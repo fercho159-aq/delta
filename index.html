@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Delta Manufacturing - Servicio de Corte Láser de Alta Precisión. 45 años de experiencia en soluciones industriales. Análisis de elemento finito y tecnología de vanguardia.">
+    <meta name="keywords"
+        content="corte láser, corte laser industrial, corte CNC, Delta Manufacturing, manufactura, México, análisis elemento finito">
+    <title>Corte Láser | Delta Manufacturing - Precisión Industrial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Delta<span class="logo-accent">Manufacturing</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicio" class="nav-link">Corte Láser</a></li>
+                <li><a href="#ventajas" class="nav-link">Ventajas</a></li>
+                <li><a href="#aplicaciones" class="nav-link">Aplicaciones</a></li>
+                <li><a href="#contacto" class="nav-link cta-link">Cotizar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero hero-laser" id="inicio">
+        <div class="hero-background">
+            <div class="laser-beam laser-beam-1"></div>
+            <div class="laser-beam laser-beam-2"></div>
+            <div class="laser-beam laser-beam-3"></div>
+            <div class="particles" id="particles"></div>
+            <div class="sparks-container" id="sparks"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge laser-badge">
+                <span class="badge-icon">🔥</span>
+                <span>Tecnología de Corte de Precisión</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Corte</span>
+                <span class="gradient-text-laser">Láser</span>
+                <span class="title-line">Industrial</span>
+            </h1>
+            <p class="hero-subtitle">Precisión milimétrica. Resultados extraordinarios.</p>
+            <p class="hero-description">
+                Con más de <strong>45 años de experiencia</strong>, Delta Manufacturing es líder en soluciones de corte
+                láser industrial.
+                Contamos con herramientas avanzadas de <strong>análisis de elemento finito</strong> para evaluar y
+                optimizar la resistencia
+                y el rendimiento de sus productos.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn btn-laser">
+                    <span>Solicitar Cotización</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#servicio" class="btn btn-outline-laser">
+                    <span>Conocer Más</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="45">0</span>
+                    <span class="stat-label">Años de Experiencia</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="0.01">0</span>
+                    <span class="stat-suffix">mm</span>
+                    <span class="stat-label">Precisión de Corte</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="24">0</span>
+                    <span class="stat-suffix">h</span>
+                    <span class="stat-label">Producción Continua</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-wrapper laser-glow">
+                <img src="images/laser_cutting_hero.png" alt="Corte Láser Industrial - Delta Manufacturing"
+                    loading="eager">
+                <div class="image-glow laser-image-glow"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Descubre más</span>
+        </div>
+    </section>
+
+    <!-- About Service Section -->
+    <section class="about-service" id="servicio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag laser-tag">Servicio Especializado</span>
+                <h2 class="section-title">¿Qué es el <span class="gradient-text-laser">Corte Láser</span>?</h2>
+                <p class="section-description">Tecnología de vanguardia para cortes precisos y acabados perfectos</p>
+            </div>
+
+            <div class="service-showcase">
+                <div class="showcase-content">
+                    <h3>Precisión que define la excelencia</h3>
+                    <p>
+                        El corte láser es una tecnología de fabricación que utiliza un haz de luz altamente concentrado
+                        para cortar materiales con una precisión extraordinaria. En Delta Manufacturing, llevamos esta
+                        tecnología al siguiente nivel con equipos de última generación y operadores altamente
+                        capacitados.
+                    </p>
+                    <ul class="showcase-list">
+                        <li>
+                            <span class="list-icon">✓</span>
+                            <span>Cortes limpios sin necesidad de acabado posterior</span>
+                        </li>
+                        <li>
+                            <span class="list-icon">✓</span>
+                            <span>Tolerancias de hasta ±0.01mm</span>
+                        </li>
+                        <li>
+                            <span class="list-icon">✓</span>
+                            <span>Sin deformación térmica del material</span>
+                        </li>
+                        <li>
+                            <span class="list-icon">✓</span>
+                            <span>Ideal para geometrías complejas</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-laser">Solicitar Información</a>
+                </div>
+                <div class="showcase-visual">
+                    <div class="tech-card">
+                        <div class="tech-icon">🔬</div>
+                        <h4>Análisis FEA</h4>
+                        <p>Análisis de Elemento Finito para optimizar resistencia y rendimiento</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">⚡</div>
+                        <h4>Alta Velocidad</h4>
+                        <p>Producción rápida sin comprometer la calidad del corte</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">📐</div>
+                        <h4>CAD/CAM</h4>
+                        <p>Diseño digital integrado para máxima precisión</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">🛡️</div>
+                        <h4>Control de Calidad</h4>
+                        <p>Inspección rigurosa en cada pieza producida</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section class="advantages" id="ventajas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag laser-tag">Ventajas Competitivas</span>
+                <h2 class="section-title">¿Por qué elegir <span class="gradient-text-laser">nuestro servicio</span>?
+                </h2>
+                <p class="section-description">45 años de dedicación respaldan nuestra excelencia</p>
+            </div>
+
+            <div class="advantages-grid">
+                <div class="advantage-card featured">
+                    <div class="advantage-number">01</div>
+                    <div class="advantage-icon">🎯</div>
+                    <h3>Precisión Extrema</h3>
+                    <p>Tolerancias de hasta ±0.01mm. Cada corte es ejecutado con exactitud milimétrica para piezas que
+                        encajan perfectamente.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">02</div>
+                    <div class="advantage-icon">⚡</div>
+                    <h3>Velocidad Superior</h3>
+                    <p>Alta velocidad de producción sin sacrificar calidad. Entregas en tiempos récord para mantener su
+                        cadena de producción activa.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">03</div>
+                    <div class="advantage-icon">🔧</div>
+                    <h3>Versatilidad Total</h3>
+                    <p>Capacidad de cortar acero, aluminio, acero inoxidable, cobre, latón y más materiales con el mismo
+                        nivel de excelencia.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">04</div>
+                    <div class="advantage-icon">💰</div>
+                    <h3>Costo-Efectividad</h3>
+                    <p>Sin herramientas de corte que se desgasten. Menor desperdicio de material. Mayor rentabilidad
+                        para su proyecto.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">05</div>
+                    <div class="advantage-icon">🔬</div>
+                    <h3>Análisis FEA</h3>
+                    <p>Herramientas avanzadas de análisis de elemento finito para evaluar y optimizar la resistencia de
+                        sus productos antes de producción.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-number">06</div>
+                    <div class="advantage-icon">✨</div>
+                    <h3>Acabado Premium</h3>
+                    <p>Bordes limpios y sin rebabas. Muchas piezas no requieren operaciones de acabado adicionales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materials Section -->
+    <section class="materials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag laser-tag">Materiales</span>
+                <h2 class="section-title">Trabajamos con <span class="gradient-text-laser">diversos materiales</span>
+                </h2>
+            </div>
+            <div class="materials-showcase">
+                <div class="material-item">
+                    <div class="material-icon">🔩</div>
+                    <span>Acero al Carbono</span>
+                </div>
+                <div class="material-item">
+                    <div class="material-icon">✨</div>
+                    <span>Acero Inoxidable</span>
+                </div>
+                <div class="material-item">
+                    <div class="material-icon">🪙</div>
+                    <span>Aluminio</span>
+                </div>
+                <div class="material-item">
+                    <div class="material-icon">🔶</div>
+                    <span>Cobre</span>
+                </div>
+                <div class="material-item">
+                    <div class="material-icon">🟡</div>
+                    <span>Latón</span>
+                </div>
+                <div class="material-item">
+                    <div class="material-icon">⬛</div>
+                    <span>Acero Galvanizado</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications Section -->
+    <section class="applications" id="aplicaciones">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag laser-tag">Aplicaciones</span>
+                <h2 class="section-title">Sectores que <span class="gradient-text-laser">confían en nosotros</span></h2>
+                <p class="section-description">Soluciones integrales para diversas ramas industriales</p>
+            </div>
+
+            <div class="applications-grid">
+                <div class="application-card">
+                    <div class="application-icon">🚗</div>
+                    <h3>Automotriz</h3>
+                    <p>Piezas de precisión para la industria automotriz y autopartes.</p>
+                </div>
+                <div class="application-card">
+                    <div class="application-icon">✈️</div>
+                    <h3>Aeroespacial</h3>
+                    <p>Componentes críticos con tolerancias extremas para aviación.</p>
+                </div>
+                <div class="application-card">
+                    <div class="application-icon">🏗️</div>
+                    <h3>Construcción</h3>
+                    <p>Elementos estructurales y decorativos de alta calidad.</p>
+                </div>
+                <div class="application-card">
+                    <div class="application-icon">⚙️</div>
+                    <h3>Maquinaria Industrial</h3>
+                    <p>Partes y refacciones para equipos industriales.</p>
+                </div>
+                <div class="application-card">
+                    <div class="application-icon">🏥</div>
+                    <h3>Médico</h3>
+                    <p>Instrumentos y equipos con estándares sanitarios.</p>
+                </div>
+                <div class="application-card">
+                    <div class="application-icon">🔌</div>
+                    <h3>Electrónica</h3>
+                    <p>Gabinetes, chasis y componentes electrónicos.</p>
+                </div>
+                <div class="application-card">
+                    <div class="application-icon">🍳</div>
+                    <h3>Línea Blanca</h3>
+                    <p>Partes para electrodomésticos y aparatos del hogar.</p>
+                </div>
+                <div class="application-card">
+                    <div class="application-icon">🎨</div>
+                    <h3>Arte y Diseño</h3>
+                    <p>Piezas decorativas, señalización y proyectos creativos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag laser-tag">Nuestro Proceso</span>
+                <h2 class="section-title">De tu idea a la <span class="gradient-text-laser">realidad</span></h2>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Recepción del Proyecto</h4>
+                        <p>Recibimos tus archivos CAD o especificaciones técnicas del proyecto.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Análisis y Cotización</h4>
+                        <p>Evaluamos el proyecto con análisis FEA y enviamos cotización detallada.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Programación CNC</h4>
+                        <p>Programamos las máquinas con parámetros optimizados para tu material.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Corte de Precisión</h4>
+                        <p>Ejecutamos el corte láser con control de calidad continuo.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h4>Inspección Final</h4>
+                        <p>Verificamos cada pieza para garantizar que cumple especificaciones.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h4>Entrega</h4>
+                        <p>Empacamos y entregamos tu proyecto en tiempo y forma.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para llevar tu proyecto al <span class="gradient-text-laser">siguiente nivel</span>?</h2>
+                <p>Somos artífices de soluciones integrales, abordando de manera eficaz y eficiente los desafíos de
+                    abastecimiento en diversas ramas industriales.</p>
+                <div class="cta-buttons">
+                    <a href="#contacto" class="btn btn-laser btn-lg">
+                        <span>Solicitar Cotización Gratis</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="tel:+525515431306" class="btn btn-outline-laser btn-lg">
+                        <span>📞 Llamar Ahora</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag laser-tag">Contáctanos</span>
+                    <h2 class="section-title">Solicita tu <span class="gradient-text-laser">cotización</span></h2>
+                    <p class="contact-description">
+                        Con más de 45 años de experiencia, estamos listos para atender tus necesidades de corte láser.
+                        Contáctanos para una cotización sin compromiso.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon laser-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>Agua Marina Mz. 001, Pueblo San Juan Ixtacala, 54160 Tlalnepantla, Estado de México
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon laser-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Teléfonos</h4>
+                                <p>55 1543-1306 / 55 1326-1418</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon laser-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>55 8020-8452 / 56 3670-8284</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon laser-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@delta-manufacturing.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon laser-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Horario</h4>
+                                <p>Lun-Vie: 09:00 - 19:00 | Sáb: 09:00 - 12:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper laser-form">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-header">
+                            <h3>🔥 Cotiza tu Corte Láser</h3>
+                            <p>Respuesta en menos de 24 horas</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Correo electrónico *</label>
+                                <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono">Teléfono *</label>
+                                <input type="tel" id="telefono" name="telefono" required placeholder="(55) 1234-5678">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="empresa">Empresa</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa">
+                        </div>
+                        <div class="form-group">
+                            <label for="material">Material a cortar</label>
+                            <select id="material" name="material">
+                                <option value="">Selecciona el material</option>
+                                <option value="acero">Acero al Carbono</option>
+                                <option value="inoxidable">Acero Inoxidable</option>
+                                <option value="aluminio">Aluminio</option>
+                                <option value="cobre">Cobre</option>
+                                <option value="laton">Latón</option>
+                                <option value="galvanizado">Acero Galvanizado</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Describe tu proyecto</label>
+                            <textarea id="mensaje" name="mensaje" rows="4"
+                                placeholder="Especificaciones, cantidad de piezas, archivos CAD disponibles..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-laser btn-full">
+                            <span>Enviar Solicitud</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-laser">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">Delta<span class="logo-accent">Manufacturing</span></span>
+                    </a>
+                    <p>45 años siendo artífices de soluciones integrales. Líderes en corte láser industrial con
+                        tecnología de vanguardia y análisis de elemento finito.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegación</h4>
+                        <ul>
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#servicio">Corte Láser</a></li>
+                            <li><a href="#ventajas">Ventajas</a></li>
+                            <li><a href="#aplicaciones">Aplicaciones</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Servicios</h4>
+                        <ul>
+                            <li><a href="#servicio">Corte Láser CNC</a></li>
+                            <li><a href="#servicio">Análisis FEA</a></li>
+                            <li><a href="#servicio">Diseño CAD/CAM</a></li>
+                            <li><a href="#contacto">Cotizaciones</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Delta Manufacturing. Todos los derechos reservados.</p>
+                <p>Artífices de soluciones integrales ◆ 45 años de excelencia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content laser-modal">
+            <div class="modal-icon">✓</div>
+            <h3>¡Solicitud enviada!</h3>
+            <p>Hemos recibido tu solicitud de cotización para corte láser. Nuestro equipo técnico la evaluará y te
+                contactaremos en menos de 24 horas. Gracias por confiar en Delta Manufacturing.</p>
+            <button class="btn btn-laser" onclick="closeModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5558208452?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20Corte%20L%C3%A1ser"
+        target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <div class="whatsapp-tooltip">¡Cotiza ahora!</div>
+        <svg viewBox="0 0 32 32" fill="currentColor">
+            <path
+                d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958C9.726 30.848 12.742 32 16.004 32 24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.534 22.588c-.398 1.12-1.972 2.05-3.242 2.322-.87.184-2.004.332-5.826-1.252-4.89-2.026-8.034-6.986-8.276-7.312-.234-.326-1.962-2.612-1.962-4.982s1.242-3.536 1.684-4.018c.398-.434.926-.542 1.234-.542.308 0 .616.002.886.016.284.014.666-.108 1.042.794.398 1.18 1.354 4.044 1.472 4.336.118.292.196.634.04.968-.156.334-.234.542-.46.834-.226.292-.476.652-.68.876-.226.26-.462.542-.198.982s1.18 1.946 2.532 3.154c1.74 1.554 3.204 2.034 3.658 2.262.454.228.718.19.982-.116.264-.306 1.132-1.318 1.434-1.772.302-.454.604-.376.998-.226.398.15 2.526 1.19 2.96 1.408.434.218.724.326.832.508.108.18.108 1.054-.29 2.174z" />
+        </svg>
+        <div class="whatsapp-pulse"></div>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
